@@ -108,13 +108,31 @@
     "sortOrder": 12
   },
   {
+    "id": "article-build-your-legacy-the-new-hall-of-monuments-has-arrived",
+    "title": "Build Your Legacy: The New Hall of Monuments Has Arrived",
+    "url": "./en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived",
+    "imageUrl": "https://d169gnos68toqd.cloudfront.net/moon-announce/attachments/spo7qvi5ezfks2yvaa7ey3n2-gw3armor.full.jpg",
+    "game": "Guild Wars 3",
+    "date": "by Guild Wars 3 Team Article 13",
+    "sortOrder": 13
+  },
+  {
+    "id": "gw2--2079355998",
+    "title": "Build Your Legacy: The New Hall of Monuments Has Arrived",
+    "url": "https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/",
+    "imageUrl": "",
+    "game": "Guild Wars 2",
+    "date": "by The Guild Wars 2 Team on December 08, 2026",
+    "sortOrder": 1
+  },
+  {
     "id": "gw2--2030198549",
     "title": "Black Friday 2026: Guild Wars Franchise Savings",
     "url": "https://www.guildwars2.com/en/news/black-friday-2026-guild-wars-franchise-savings/",
     "imageUrl": "",
     "game": "Guild Wars 2",
     "date": "by The Guild Wars 2 Team on November 24, 2026",
-    "sortOrder": 1
+    "sortOrder": 2
   },
   {
     "id": "gw2-1154172449",
@@ -123,7 +141,7 @@
     "imageUrl": "",
     "game": "Guild Wars 2",
     "date": "by The Guild Wars 2 Team on November 23, 2026",
-    "sortOrder": 2
+    "sortOrder": 3
   },
   {
     "id": "gw2-1659637484",
@@ -132,7 +150,7 @@
     "imageUrl": "",
     "game": "Guild Wars 2",
     "date": "by The Guild Wars 2 Team on November 10, 2026",
-    "sortOrder": 3
+    "sortOrder": 4
   },
   {
     "id": "gw2-278277949",
@@ -141,15 +159,6 @@
     "imageUrl": "",
     "game": "Guild Wars 2",
     "date": "by The Guild Wars 2 Team on November 10, 2026",
-    "sortOrder": 4
-  },
-  {
-    "id": "gw2-1383298964",
-    "title": "Announcing Guild Wars Afterlife—Prepurchase Available Now!",
-    "url": "https://www.guildwars2.com/en/news/announcing-guild-wars-afterlife-prepurchase-available-now/",
-    "imageUrl": "",
-    "game": "Guild Wars 2",
-    "date": "by The Guild Wars 2 Team on November 03, 2026",
     "sortOrder": 5
   }
 ]
